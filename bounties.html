@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ใบนำจับ — One Piece Encyclopedia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Noto+Sans+Thai:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .wanted-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    .wanted-poster {
+      background: #f5edd6;
+      border: 3px solid #8b6914;
+      border-radius: 4px;
+      overflow: hidden;
+      transition: all 180ms ease;
+      box-shadow: 2px 4px 12px rgba(0,0,0,.15), inset 0 0 0 1px rgba(255,255,255,.4);
+      cursor: default;
+    }
+    .wanted-poster:hover { transform: translateY(-4px) rotate(0.5deg); box-shadow: 4px 8px 24px rgba(0,0,0,.2); }
+    .wanted-poster__header {
+      background: #8b1a1a;
+      color: #f5edd6;
+      text-align: center;
+      padding: 6px 8px 4px;
+      font-size: .65rem;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+    .wanted-poster__wanted {
+      background: #8b1a1a;
+      color: #f5c842;
+      text-align: center;
+      font-size: 1.3rem;
+      font-weight: 900;
+      letter-spacing: .12em;
+      padding: 2px 8px 6px;
+      font-style: italic;
+    }
+    .wanted-poster__img {
+      width: 100%;
+      aspect-ratio: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 4rem;
+      border-top: 2px solid #8b6914;
+      border-bottom: 2px solid #8b6914;
+    }
+    .wanted-poster__name {
+      text-align: center;
+      font-size: .75rem;
+      font-weight: 700;
+      padding: 8px 8px 2px;
+      letter-spacing: .04em;
+      color: #2a1a00;
+      line-height: 1.3;
+    }
+    .wanted-poster__alias {
+      text-align: center;
+      font-size: .62rem;
+      color: #7a5a20;
+      padding: 0 8px 4px;
+    }
+    .wanted-poster__divider {
+      height: 1px;
+      background: #8b6914;
+      margin: 4px 10px;
+      opacity: .4;
+    }
+    .wanted-poster__bounty-label {
+      text-align: center;
+      font-size: .55rem;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: #8b6914;
+      padding: 4px 8px 0;
+    }
+    .wanted-poster__bounty {
+      text-align: center;
+      font-size: .8rem;
+      font-weight: 900;
+      color: #2a1a00;
+      padding: 0 8px 10px;
+      letter-spacing: .02em;
+    }
+    .wanted-poster__footer {
+      background: #8b6914;
+      color: #f5edd6;
+      text-align: center;
+      font-size: .5rem;
+      letter-spacing: .08em;
+      padding: 3px 8px;
+      text-transform: uppercase;
+    }
+
+    /* Table section */
+    .bounty-section-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin: 48px 0 20px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--color-border);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    @media (max-width: 600px) {
+      .wanted-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">☠</span>
+          <span class="logo-text">One Piece <span class="logo-sub">Encyclopedia</span></span>
+        </a>
+        <nav class="main-nav">
+          <a href="index.html" class="nav-link">หน้าแรก</a>
+          <a href="characters.html" class="nav-link">ตัวละคร</a>
+          <a href="islands.html" class="nav-link">เกาะ &amp; สถานที่</a>
+          <a href="bounties.html" class="nav-link active">ใบนำจับ</a>
+          <a href="facts.html" class="nav-link">น่าสนใจ</a>
+        </nav>
+        <button class="nav-toggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <div class="container">
+        <h1>💰 ใบนำจับ</h1>
+        <p>รวมค่าหัวโจรสลัดและอาชญากรที่น่าสนใจทั่วโลก One Piece</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+
+        <!-- TOP BOUNTIES TABLE -->
+        <h2 class="bounty-section-title">🏆 ค่าหัวสูงสุดในประวัติศาสตร์</h2>
+
+        <div class="bounty-table-wrap" style="margin-bottom:56px">
+          <table class="bounty-table">
+            <thead>
+              <tr>
+                <th style="width:52px">อันดับ</th>
+                <th>ชื่อ</th>
+                <th>ฉายา</th>
+                <th>กลุ่ม</th>
+                <th style="text-align:right">ค่าหัว (Berry)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="rank-badge rank-1">1</span></td>
+                <td><strong>Gol D. Roger</strong></td>
+                <td style="color:var(--color-muted);font-size:.82rem">King of the Pirates</td>
+                <td><span class="tag tag--other">Roger Pirates</span></td>
+                <td style="text-align:right;font-weight:700;color:var(--color-gold)">5,564,800,000</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge rank-2">2</span></td>
+                <td><strong>Edward Newgate</strong></td>
+                <td style="color:var(--color-muted);font-size:.82rem">Whitebeard</td>
+                <td><span class="tag tag--yonko">Former Yonko</span></td>
+                <td style="text-align:right;font-weight:700;color:var(--color-gold)">5,046,000,000</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge rank-3">3</span></td>
+                <td><strong>Kaido</strong></td>
+                <td style="color:var(--color-muted);font-size:.82rem">King of the Beasts</td>
+                <td><span class="tag tag--yonko">Former Yonko</span></td>
+                <td style="text-align:right;font-weight:700;color:var(--color-gold)">4,611,100,000</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge rank-other">4</span></td>
+                <td><strong>Charlotte Linlin</strong></td>
+                <td style="color:var(--color-muted);font-size:.82rem">Big Mom</td>
+                <td><span class="tag tag--yonko">Former Yonko</span></td>
+                <td style="text-align:right;font-weight:700;color:var(--color-gold)">4,388,000,000</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge rank-other">5</span></td>
+                <td><strong>Shanks</strong></td>
+                <td style="color:var(--color-muted);font-size:.82rem">Red-Haired Shanks</td>
+                <td><span class="tag tag--yonko">Yonko</span></td>
+                <td style="text-align:right;font-weight:700;color:var(--color-gold)">4,048,900,000</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge rank-other">6</span></td>
+                <td><strong>Marshall D. Teach</strong></td>
+                <td style="color:var(--color-muted);font-size:.82rem">Blackbeard</td>
+                <td><span class="tag tag--yonko">Yonko</span></td>
+                <td style="text-align:right;font-weight:700;color:var(--color-gold)">3,996,000,000</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge rank-other">7</span></td>
+                <td><strong>Dracule Mihawk</strong></td>
+                <td style="color:var(--color-muted);font-size:.82rem">Hawk-Eye Mihawk</td>
+                <td><span class="tag tag--warlord">Former Warlord</span></td>
+                <td style="text-align:right;font-weight:700;color:var(--color-gold)">3,590,000,000</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge rank-other">8</span></td>
+                <td><strong>Monkey D. Luffy</strong></td>
+                <td style="color:var(--color-muted);font-size:.82rem">Straw Hat Luffy</td>
+                <td><span class="tag tag--yonko">Yonko</span></td>
+                <td style="text-align:right;font-weight:700;color:var(--color-gold)">3,000,000,000</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge rank-other">8</span></td>
+                <td><strong>Trafalgar D. Water Law</strong></td>
+                <td style="color:var(--color-muted);font-size:.82rem">Surgeon of Death</td>
+                <td><span class="tag tag--warlord">Former Warlord</span></td>
+                <td style="text-align:right;font-weight:700;color:var(--color-gold)">3,000,000,000</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge rank-other">8</span></td>
+                <td><strong>Eustass Kid</strong></td>
+                <td style="color:var(--color-muted);font-size:.82rem">Captain Kid</td>
+                <td><span class="tag tag--other">Kid Pirates</span></td>
+                <td style="text-align:right;font-weight:700;color:var(--color-gold)">3,000,000,000</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge rank-other">11</span></td>
+                <td><strong>Sir Crocodile</strong></td>
+                <td style="color:var(--color-muted);font-size:.82rem">Desert King</td>
+                <td><span class="tag tag--warlord">Former Warlord</span></td>
+                <td style="text-align:right;font-weight:700;color:var(--color-gold)">1,965,000,000</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge rank-other">12</span></td>
+                <td><strong>Boa Hancock</strong></td>
+                <td style="color:var(--color-muted);font-size:.82rem">Pirate Empress</td>
+                <td><span class="tag tag--warlord">Former Warlord</span></td>
+                <td style="text-align:right;font-weight:700;color:var(--color-gold)">1,659,000,000</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge rank-other">13</span></td>
+                <td><strong>Roronoa Zoro</strong></td>
+                <td style="color:var(--color-muted);font-size:.82rem">Pirate Hunter</td>
+                <td><span class="tag tag--crew">Straw Hats</span></td>
+                <td style="text-align:right;font-weight:700;color:var(--color-gold)">1,111,000,000</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge rank-other">14</span></td>
+                <td><strong>Jinbe</strong></td>
+                <td style="color:var(--color-muted);font-size:.82rem">Knight of the Sea</td>
+                <td><span class="tag tag--crew">Straw Hats</span></td>
+                <td style="text-align:right;font-weight:700;color:var(--color-gold)">1,100,000,000</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge rank-other">15</span></td>
+                <td><strong>Vinsmoke Sanji</strong></td>
+                <td style="color:var(--color-muted);font-size:.82rem">Black Leg</td>
+                <td><span class="tag tag--crew">Straw Hats</span></td>
+                <td style="text-align:right;font-weight:700;color:var(--color-gold)">1,032,000,000</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge rank-other">16</span></td>
+                <td><strong>Nico Robin</strong></td>
+                <td style="color:var(--color-muted);font-size:.82rem">Demon Child</td>
+                <td><span class="tag tag--crew">Straw Hats</span></td>
+                <td style="text-align:right;font-weight:700;color:var(--color-gold)">930,000,000</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge rank-other">17</span></td>
+                <td><strong>Portgas D. Ace</strong></td>
+                <td style="color:var(--color-muted);font-size:.82rem">Fire Fist</td>
+                <td><span class="tag tag--other">Whitebeard Pirates</span></td>
+                <td style="text-align:right;font-weight:700;color:var(--color-gold)">550,000,000</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge rank-other">18</span></td>
+                <td><strong>Usopp</strong></td>
+                <td style="color:var(--color-muted);font-size:.82rem">God Usopp</td>
+                <td><span class="tag tag--crew">Straw Hats</span></td>
+                <td style="text-align:right;font-weight:700;color:var(--color-gold)">500,000,000</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge rank-other">19</span></td>
+                <td><strong>Franky</strong></td>
+                <td style="color:var(--color-muted);font-size:.82rem">Iron Man</td>
+                <td><span class="tag tag--crew">Straw Hats</span></td>
+                <td style="text-align:right;font-weight:700;color:var(--color-gold)">394,000,000</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge rank-other">20</span></td>
+                <td><strong>Brook</strong></td>
+                <td style="color:var(--color-muted);font-size:.82rem">Soul King</td>
+                <td><span class="tag tag--crew">Straw Hats</span></td>
+                <td style="text-align:right;font-weight:700;color:var(--color-gold)">383,000,000</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge rank-other">21</span></td>
+                <td><strong>Nami</strong></td>
+                <td style="color:var(--color-muted);font-size:.82rem">Cat Burglar</td>
+                <td><span class="tag tag--crew">Straw Hats</span></td>
+                <td style="text-align:right;font-weight:700;color:var(--color-gold)">366,000,000</td>
+              </tr>
+              <tr>
+                <td><span class="rank-badge rank-other">—</span></td>
+                <td><strong>Tony Tony Chopper</strong></td>
+                <td style="color:var(--color-muted);font-size:.82rem">Cotton Candy Lover</td>
+                <td><span class="tag tag--crew">Straw Hats</span></td>
+                <td style="text-align:right;font-weight:700;color:var(--color-gold)">1,000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- WANTED POSTERS -->
+        <h2 class="bounty-section-title">📜 Straw Hat Pirates — Wanted Posters</h2>
+        <div class="wanted-grid" style="margin-bottom:56px">
+
+          <div class="wanted-poster">
+            <div class="wanted-poster__header">World Government</div>
+            <div class="wanted-poster__wanted">WANTED</div>
+            <div class="wanted-poster__img" style="background:#dceefa"><img src="https://static.wikia.nocookie.net/onepiece/images/6/6d/Monkey_D._Luffy_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20240306200817" alt="Luffy" onerror="this.outerHTML='🎩'" /></div>
+            <div class="wanted-poster__name">MONKEY D. LUFFY</div>
+            <div class="wanted-poster__alias">"Straw Hat Luffy"</div>
+            <div class="wanted-poster__divider"></div>
+            <div class="wanted-poster__bounty-label">Dead or Alive</div>
+            <div class="wanted-poster__bounty">฿ 3,000,000,000</div>
+            <div class="wanted-poster__footer">Marines HQ</div>
+          </div>
+
+          <div class="wanted-poster">
+            <div class="wanted-poster__header">World Government</div>
+            <div class="wanted-poster__wanted">WANTED</div>
+            <div class="wanted-poster__img" style="background:#ddf0e4"><img src="https://static.wikia.nocookie.net/onepiece/images/5/52/Roronoa_Zoro_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20241029161719" alt="Zoro" onerror="this.outerHTML='⚔️'" /></div>
+            <div class="wanted-poster__name">RORONOA ZORO</div>
+            <div class="wanted-poster__alias">"Pirate Hunter Zoro"</div>
+            <div class="wanted-poster__divider"></div>
+            <div class="wanted-poster__bounty-label">Dead or Alive</div>
+            <div class="wanted-poster__bounty">฿ 1,111,000,000</div>
+            <div class="wanted-poster__footer">Marines HQ</div>
+          </div>
+
+          <div class="wanted-poster">
+            <div class="wanted-poster__header">World Government</div>
+            <div class="wanted-poster__wanted">WANTED</div>
+            <div class="wanted-poster__img" style="background:#fce8ec"><img src="https://static.wikia.nocookie.net/onepiece/images/b/b6/Sanji_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20240122012744" alt="Sanji" onerror="this.outerHTML='🍳'" /></div>
+            <div class="wanted-poster__name">VINSMOKE SANJI</div>
+            <div class="wanted-poster__alias">"Black Leg Sanji"</div>
+            <div class="wanted-poster__divider"></div>
+            <div class="wanted-poster__bounty-label">Alive Only</div>
+            <div class="wanted-poster__bounty">฿ 1,032,000,000</div>
+            <div class="wanted-poster__footer">Marines HQ</div>
+          </div>
+
+          <div class="wanted-poster">
+            <div class="wanted-poster__header">World Government</div>
+            <div class="wanted-poster__wanted">WANTED</div>
+            <div class="wanted-poster__img" style="background:#dde8ff"><img src="https://static.wikia.nocookie.net/onepiece/images/6/6e/Jinbe_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20220625185733" alt="Jinbe" onerror="this.outerHTML='🐋'" /></div>
+            <div class="wanted-poster__name">JINBE</div>
+            <div class="wanted-poster__alias">"Knight of the Sea"</div>
+            <div class="wanted-poster__divider"></div>
+            <div class="wanted-poster__bounty-label">Dead or Alive</div>
+            <div class="wanted-poster__bounty">฿ 1,100,000,000</div>
+            <div class="wanted-poster__footer">Marines HQ</div>
+          </div>
+
+          <div class="wanted-poster">
+            <div class="wanted-poster__header">World Government</div>
+            <div class="wanted-poster__wanted">WANTED</div>
+            <div class="wanted-poster__img" style="background:#f0e8ff"><img src="https://static.wikia.nocookie.net/onepiece/images/b/bc/Nico_Robin_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20190202051257" alt="Nico Robin" onerror="this.outerHTML='🌸'" /></div>
+            <div class="wanted-poster__name">NICO ROBIN</div>
+            <div class="wanted-poster__alias">"Demon Child"</div>
+            <div class="wanted-poster__divider"></div>
+            <div class="wanted-poster__bounty-label">Dead or Alive</div>
+            <div class="wanted-poster__bounty">฿ 930,000,000</div>
+            <div class="wanted-poster__footer">Marines HQ</div>
+          </div>
+
+          <div class="wanted-poster">
+            <div class="wanted-poster__header">World Government</div>
+            <div class="wanted-poster__wanted">WANTED</div>
+            <div class="wanted-poster__img" style="background:#f5eeff"><img src="https://static.wikia.nocookie.net/onepiece/images/3/35/Usopp_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20221127233827" alt="Usopp" onerror="this.outerHTML='🎯'" /></div>
+            <div class="wanted-poster__name">USOPP</div>
+            <div class="wanted-poster__alias">"God Usopp"</div>
+            <div class="wanted-poster__divider"></div>
+            <div class="wanted-poster__bounty-label">Dead or Alive</div>
+            <div class="wanted-poster__bounty">฿ 500,000,000</div>
+            <div class="wanted-poster__footer">Marines HQ</div>
+          </div>
+
+          <div class="wanted-poster">
+            <div class="wanted-poster__header">World Government</div>
+            <div class="wanted-poster__wanted">WANTED</div>
+            <div class="wanted-poster__img" style="background:#dceefa"><img src="https://static.wikia.nocookie.net/onepiece/images/8/8c/Franky_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20241110020715" alt="Franky" onerror="this.outerHTML='🔧'" /></div>
+            <div class="wanted-poster__name">FRANKY</div>
+            <div class="wanted-poster__alias">"Iron Man Franky"</div>
+            <div class="wanted-poster__divider"></div>
+            <div class="wanted-poster__bounty-label">Dead or Alive</div>
+            <div class="wanted-poster__bounty">฿ 394,000,000</div>
+            <div class="wanted-poster__footer">Marines HQ</div>
+          </div>
+
+          <div class="wanted-poster">
+            <div class="wanted-poster__header">World Government</div>
+            <div class="wanted-poster__wanted">WANTED</div>
+            <div class="wanted-poster__img" style="background:#eeebff"><img src="https://static.wikia.nocookie.net/onepiece/images/4/41/Brook_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20161016160925" alt="Brook" onerror="this.outerHTML='🎸'" /></div>
+            <div class="wanted-poster__name">BROOK</div>
+            <div class="wanted-poster__alias">"Soul King Brook"</div>
+            <div class="wanted-poster__divider"></div>
+            <div class="wanted-poster__bounty-label">Dead or Alive</div>
+            <div class="wanted-poster__bounty">฿ 383,000,000</div>
+            <div class="wanted-poster__footer">Marines HQ</div>
+          </div>
+
+          <div class="wanted-poster">
+            <div class="wanted-poster__header">World Government</div>
+            <div class="wanted-poster__wanted">WANTED</div>
+            <div class="wanted-poster__img" style="background:#fef9d7"><img src="https://static.wikia.nocookie.net/onepiece/images/6/68/Nami_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20190720162446" alt="Nami" onerror="this.outerHTML='🌊'" /></div>
+            <div class="wanted-poster__name">NAMI</div>
+            <div class="wanted-poster__alias">"Cat Burglar Nami"</div>
+            <div class="wanted-poster__divider"></div>
+            <div class="wanted-poster__bounty-label">Dead or Alive</div>
+            <div class="wanted-poster__bounty">฿ 366,000,000</div>
+            <div class="wanted-poster__footer">Marines HQ</div>
+          </div>
+
+          <div class="wanted-poster">
+            <div class="wanted-poster__header">World Government</div>
+            <div class="wanted-poster__wanted">WANTED</div>
+            <div class="wanted-poster__img" style="background:#ddf5e8"><img src="https://static.wikia.nocookie.net/onepiece/images/a/af/Tony_Tony_Chopper_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20240720150824" alt="Chopper" onerror="this.outerHTML='🦌'" /></div>
+            <div class="wanted-poster__name">TONY TONY CHOPPER</div>
+            <div class="wanted-poster__alias">"Cotton Candy Lover"</div>
+            <div class="wanted-poster__divider"></div>
+            <div class="wanted-poster__bounty-label">Dead or Alive</div>
+            <div class="wanted-poster__bounty">฿ 1,000</div>
+            <div class="wanted-poster__footer">Marines HQ</div>
+          </div>
+
+        </div>
+
+        <!-- OTHER NOTABLE POSTERS -->
+        <h2 class="bounty-section-title">⭐ ค่าหัวระดับตำนาน</h2>
+        <div class="wanted-grid">
+
+          <div class="wanted-poster">
+            <div class="wanted-poster__header">World Government</div>
+            <div class="wanted-poster__wanted">WANTED</div>
+            <div class="wanted-poster__img" style="background:#fef9e0"><img src="https://static.wikia.nocookie.net/onepiece/images/3/3c/Gol_D_Roger_Anime_Concept_Art.png/revision/latest/scale-to-width-down/300?cb=20200104162145" alt="Gol D. Roger" onerror="this.outerHTML='👒'" /></div>
+            <div class="wanted-poster__name">GOL D. ROGER</div>
+            <div class="wanted-poster__alias">"Pirate King"</div>
+            <div class="wanted-poster__divider"></div>
+            <div class="wanted-poster__bounty-label">Dead or Alive</div>
+            <div class="wanted-poster__bounty">฿ 5,564,800,000</div>
+            <div class="wanted-poster__footer">Marines HQ</div>
+          </div>
+
+          <div class="wanted-poster">
+            <div class="wanted-poster__header">World Government</div>
+            <div class="wanted-poster__wanted">WANTED</div>
+            <div class="wanted-poster__img" style="background:#dceefa"><img src="https://static.wikia.nocookie.net/onepiece/images/9/9e/Edward_Newgate_Anime_Infobox.png/revision/latest/scale-to-width-down/300?cb=20180402145454" alt="Whitebeard" onerror="this.outerHTML='🌊'" /></div>
+            <div class="wanted-poster__name">EDWARD NEWGATE</div>
+            <div class="wanted-poster__alias">"Whitebeard"</div>
+            <div class="wanted-poster__divider"></div>
+            <div class="wanted-poster__bounty-label">Dead or Alive</div>
+            <div class="wanted-poster__bounty">฿ 5,046,000,000</div>
+            <div class="wanted-poster__footer">Marines HQ</div>
+          </div>
+
+          <div class="wanted-poster">
+            <div class="wanted-poster__header">World Government</div>
+            <div class="wanted-poster__wanted">WANTED</div>
+            <div class="wanted-poster__img" style="background:#ede0ff"><img src="https://static.wikia.nocookie.net/onepiece/images/e/e9/Kaido_Anime_Infobox.png/revision/latest/scale-to-width-down/300?cb=20210625051831" alt="Kaido" onerror="this.outerHTML='🐉'" /></div>
+            <div class="wanted-poster__name">KAIDO</div>
+            <div class="wanted-poster__alias">"King of the Beasts"</div>
+            <div class="wanted-poster__divider"></div>
+            <div class="wanted-poster__bounty-label">Dead or Alive</div>
+            <div class="wanted-poster__bounty">฿ 4,611,100,000</div>
+            <div class="wanted-poster__footer">Marines HQ</div>
+          </div>
+
+          <div class="wanted-poster">
+            <div class="wanted-poster__header">World Government</div>
+            <div class="wanted-poster__wanted">WANTED</div>
+            <div class="wanted-poster__img" style="background:#2a2a2a"><img src="https://static.wikia.nocookie.net/onepiece/images/f/ff/Marshall_D._Teach_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20200112104542" alt="Blackbeard" onerror="this.outerHTML='⚫'" /></div>
+            <div class="wanted-poster__name">MARSHALL D. TEACH</div>
+            <div class="wanted-poster__alias">"Blackbeard"</div>
+            <div class="wanted-poster__divider"></div>
+            <div class="wanted-poster__bounty-label">Dead or Alive</div>
+            <div class="wanted-poster__bounty">฿ 3,996,000,000</div>
+            <div class="wanted-poster__footer">Marines HQ</div>
+          </div>
+
+          <div class="wanted-poster">
+            <div class="wanted-poster__header">World Government</div>
+            <div class="wanted-poster__wanted">WANTED</div>
+            <div class="wanted-poster__img" style="background:#1e1e2e"><img src="https://static.wikia.nocookie.net/onepiece/images/2/2d/Dracule_Mihawk_Manga_Infobox.png/revision/latest/scale-to-width-down/300?cb=20230316230859" alt="Mihawk" onerror="this.outerHTML='🦅'" /></div>
+            <div class="wanted-poster__name">DRACULE MIHAWK</div>
+            <div class="wanted-poster__alias">"Hawk-Eye Mihawk"</div>
+            <div class="wanted-poster__divider"></div>
+            <div class="wanted-poster__bounty-label">Dead or Alive</div>
+            <div class="wanted-poster__bounty">฿ 3,590,000,000</div>
+            <div class="wanted-poster__footer">Marines HQ</div>
+          </div>
+
+          <div class="wanted-poster">
+            <div class="wanted-poster__header">World Government</div>
+            <div class="wanted-poster__wanted">WANTED</div>
+            <div class="wanted-poster__img" style="background:#fce8f5"><img src="https://static.wikia.nocookie.net/onepiece/images/f/f0/Boa_Hancock_Anime_Infobox.png/revision/latest/scale-to-width-down/300?cb=20230126022456" alt="Boa Hancock" onerror="this.outerHTML='🐍'" /></div>
+            <div class="wanted-poster__name">BOA HANCOCK</div>
+            <div class="wanted-poster__alias">"Pirate Empress"</div>
+            <div class="wanted-poster__divider"></div>
+            <div class="wanted-poster__bounty-label">Dead or Alive</div>
+            <div class="wanted-poster__bounty">฿ 1,659,000,000</div>
+            <div class="wanted-poster__footer">Marines HQ</div>
+          </div>
+
+          <div class="wanted-poster">
+            <div class="wanted-poster__header">World Government</div>
+            <div class="wanted-poster__wanted">WANTED</div>
+            <div class="wanted-poster__img" style="background:#fff3e0"><img src="https://static.wikia.nocookie.net/onepiece/images/4/4f/Portgas_D._Ace_Anime_Infobox.png/revision/latest/scale-to-width-down/300?cb=20220311194021" alt="Portgas D. Ace" onerror="this.outerHTML='🔥'" /></div>
+            <div class="wanted-poster__name">PORTGAS D. ACE</div>
+            <div class="wanted-poster__alias">"Fire Fist Ace"</div>
+            <div class="wanted-poster__divider"></div>
+            <div class="wanted-poster__bounty-label">Dead or Alive</div>
+            <div class="wanted-poster__bounty">฿ 550,000,000</div>
+            <div class="wanted-poster__footer">Marines HQ</div>
+          </div>
+
+          <div class="wanted-poster">
+            <div class="wanted-poster__header">World Government</div>
+            <div class="wanted-poster__wanted">WANTED</div>
+            <div class="wanted-poster__img" style="background:#fef9e0"><img src="https://static.wikia.nocookie.net/onepiece/images/c/c2/Sabo_Anime_Infobox.png/revision/latest/scale-to-width-down/300?cb=20161122012115" alt="Sabo" onerror="this.outerHTML='🎩'" /></div>
+            <div class="wanted-poster__name">SABO</div>
+            <div class="wanted-poster__alias">"Chief of Staff"</div>
+            <div class="wanted-poster__divider"></div>
+            <div class="wanted-poster__bounty-label">Dead or Alive</div>
+            <div class="wanted-poster__bounty">฿ 602,000,000</div>
+            <div class="wanted-poster__footer">Marines HQ</div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo"><span class="logo-icon">☠</span><span>One Piece Encyclopedia</span></div>
+        <p class="footer-credit">ข้อมูลอ้างอิงจากมังงะและอนิเมะ One Piece โดย Eiichiro Oda · Shueisha</p>
+        <p class="footer-note">Fan-made encyclopedia — ไม่ใช่เว็บทางการ</p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

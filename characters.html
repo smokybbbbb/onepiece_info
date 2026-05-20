@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ตัวละคร — One Piece Encyclopedia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Noto+Sans+Thai:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">☠</span>
+          <span class="logo-text">One Piece <span class="logo-sub">Encyclopedia</span></span>
+        </a>
+        <nav class="main-nav">
+          <a href="index.html" class="nav-link">หน้าแรก</a>
+          <a href="characters.html" class="nav-link active">ตัวละคร</a>
+          <a href="islands.html" class="nav-link">เกาะ &amp; สถานที่</a>
+          <a href="bounties.html" class="nav-link">ใบนำจับ</a>
+          <a href="facts.html" class="nav-link">น่าสนใจ</a>
+        </nav>
+        <button class="nav-toggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <div class="container">
+        <h1>👤 ตัวละครทั้งหมด</h1>
+        <p>รวมตัวละครหลักจากโลก One Piece ทุกกลุ่ม ทุกฝ่าย</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <input type="text" class="search-input" placeholder="ค้นหาตัวละคร..." data-search />
+          <button class="filter-btn active" data-filter="all">ทั้งหมด</button>
+          <button class="filter-btn" data-filter="strawhats">Straw Hats</button>
+          <button class="filter-btn" data-filter="yonko">Yonko</button>
+          <button class="filter-btn" data-filter="marine">Marines</button>
+          <button class="filter-btn" data-filter="warlord">Warlords</button>
+          <button class="filter-btn" data-filter="revolutionary">Revolutionary</button>
+          <button class="filter-btn" data-filter="other">อื่นๆ</button>
+        </div>
+
+        <!-- STRAW HAT PIRATES -->
+        <h2 class="section-title mb-32">🏴‍☠️ Straw Hat Pirates</h2>
+        <div class="card-grid card-grid--4" style="margin-bottom:56px">
+
+          <div class="char-full-card" data-name="monkey d luffy" data-group="strawhats">
+            <div class="char-full-card__avatar" style="background:#dceefa">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/6/6d/Monkey_D._Luffy_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20240306200817" alt="Monkey D. Luffy" onerror="this.outerHTML='🎩'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Monkey D. Luffy</div>
+              <div class="char-full-card__alias">"Straw Hat Luffy"</div>
+              <div class="char-full-card__tags">
+                <span class="tag tag--crew">Captain</span>
+                <span class="tag tag--yonko">Yonko</span>
+              </div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">กัปตันเรือ Thousand Sunny ผู้กินผลปีศาจ Hito Hito no Mi: Nika ใฝ่ฝันเป็น King of the Pirates</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">3,000,000,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="roronoa zoro" data-group="strawhats">
+            <div class="char-full-card__avatar" style="background:#ddf0e4">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/5/52/Roronoa_Zoro_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20241029161719" alt="Roronoa Zoro" onerror="this.outerHTML='⚔️'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Roronoa Zoro</div>
+              <div class="char-full-card__alias">"Pirate Hunter Zoro"</div>
+              <div class="char-full-card__tags"><span class="tag tag--crew">Swordsman</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">นักดาบ 3 กระบี่ ใฝ่ฝันเป็นนักดาบที่เก่งที่สุดในโลก ศิษย์ Dracule Mihawk</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">1,111,000,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="nami" data-group="strawhats">
+            <div class="char-full-card__avatar" style="background:#fef9d7">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/6/68/Nami_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20190720162446" alt="Nami" onerror="this.outerHTML='🌊'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Nami</div>
+              <div class="char-full-card__alias">"Cat Burglar Nami"</div>
+              <div class="char-full-card__tags"><span class="tag tag--crew">Navigator</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">นักเดินเรือผู้เชี่ยวชาญแผนที่และอากาศ ฝันทำแผนที่โลกทั้งใบ ใช้อาวุธ Clima-Tact</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">366,000,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="usopp" data-group="strawhats">
+            <div class="char-full-card__avatar" style="background:#f5eeff">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/3/35/Usopp_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20221127233827" alt="Usopp" onerror="this.outerHTML='🎯'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Usopp</div>
+              <div class="char-full-card__alias">"Sogeking / God Usopp"</div>
+              <div class="char-full-card__tags"><span class="tag tag--crew">Sniper</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">มือปืนประจำเรือ ฝันเป็นนักรบแห่งท้องทะเล บุตรของ Yasopp ลูกน้อง Shanks</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">500,000,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="vinsmoke sanji" data-group="strawhats">
+            <div class="char-full-card__avatar" style="background:#fce8ec">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/b/b6/Sanji_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20240122012744" alt="Sanji" onerror="this.outerHTML='🍳'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Vinsmoke Sanji</div>
+              <div class="char-full-card__alias">"Black Leg Sanji"</div>
+              <div class="char-full-card__tags"><span class="tag tag--crew">Cook</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">พ่อครัวประจำเรือ นักเตะสายฟ้า ฝันหา All Blue มหาสมุทรในตำนาน สมาชิกตระกูล Vinsmoke</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">1,032,000,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="tony tony chopper" data-group="strawhats">
+            <div class="char-full-card__avatar" style="background:#ddf5e8">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/a/af/Tony_Tony_Chopper_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20240720150824" alt="Tony Tony Chopper" onerror="this.outerHTML='🦌'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Tony Tony Chopper</div>
+              <div class="char-full-card__alias">"Cotton Candy Lover"</div>
+              <div class="char-full-card__tags"><span class="tag tag--crew">Doctor</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">แพทย์กวางน้อย กินผล Hito Hito no Mi แปลงร่างได้หลายรูป ฝันรักษาโรคได้ทุกโรค</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">1,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="nico robin" data-group="strawhats">
+            <div class="char-full-card__avatar" style="background:#f0e8ff">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/b/bc/Nico_Robin_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20190202051257" alt="Nico Robin" onerror="this.outerHTML='🌸'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Nico Robin</div>
+              <div class="char-full-card__alias">"Demon Child"</div>
+              <div class="char-full-card__tags"><span class="tag tag--crew">Archaeologist</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">นักโบราณคดีผู้อ่าน Poneglyph ได้ กินผล Hana Hana no Mi งอกมือได้ไม่จำกัด อยากรู้ความจริงประวัติศาสตร์</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">930,000,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="franky" data-group="strawhats">
+            <div class="char-full-card__avatar" style="background:#dceefa">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/8/8c/Franky_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20241110020715" alt="Franky" onerror="this.outerHTML='🔧'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Franky</div>
+              <div class="char-full-card__alias">"Iron Man Franky"</div>
+              <div class="char-full-card__tags"><span class="tag tag--crew">Shipwright</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">ช่างต่อเรือไซบอร์ก สร้าง Thousand Sunny ฝันสร้างเรือที่ยิ่งใหญ่ที่สุดในโลก</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">394,000,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="brook" data-group="strawhats">
+            <div class="char-full-card__avatar" style="background:#eeebff">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/4/41/Brook_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20161016160925" alt="Brook" onerror="this.outerHTML='🎸'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Brook</div>
+              <div class="char-full-card__alias">"Soul King Brook"</div>
+              <div class="char-full-card__tags"><span class="tag tag--crew">Musician</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">โครงกระดูกนักดนตรี กินผล Yomi Yomi no Mi ฟื้นคืนชีพได้ครั้งเดียว ฝันพบ Laboon</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">383,000,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="jinbe" data-group="strawhats">
+            <div class="char-full-card__avatar" style="background:#dde8ff">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/6/6e/Jinbe_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20220625185733" alt="Jinbe" onerror="this.outerHTML='🐋'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Jinbe</div>
+              <div class="char-full-card__alias">"Knight of the Sea"</div>
+              <div class="char-full-card__tags">
+                <span class="tag tag--crew">Helmsman</span>
+                <span class="tag tag--warlord">Former Warlord</span>
+              </div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">นักบิดหมากรุกปลา Fish-Man Karate Master อดีต Warlord เข้าร่วม Straw Hats หลัง Wano</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">1,100,000,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- YONKO -->
+        <h2 class="section-title mb-32">👑 Four Emperors (Yonko)</h2>
+        <div class="card-grid card-grid--4" style="margin-bottom:56px">
+
+          <div class="char-full-card" data-name="shanks" data-group="yonko">
+            <div class="char-full-card__avatar" style="background:#fce8e8">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/6/66/Shanks_Anime_Infobox.png/revision/latest/scale-to-width-down/300?cb=20180607083158" alt="Shanks" onerror="this.outerHTML='🔴'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Shanks</div>
+              <div class="char-full-card__alias">"Red-Haired Shanks"</div>
+              <div class="char-full-card__tags"><span class="tag tag--yonko">Yonko</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">หนึ่งใน Yonko ผู้ทรงพลัง เป็นแรงบันดาลใจของ Luffy มีพลัง Haki ระดับสูงสุด</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">4,048,900,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="marshall d teach blackbeard" data-group="yonko">
+            <div class="char-full-card__avatar" style="background:#2a2a2a">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/f/ff/Marshall_D._Teach_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20200112104542" alt="Marshall D. Teach" onerror="this.outerHTML='⚫'" style="color:#fff" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Marshall D. Teach</div>
+              <div class="char-full-card__alias">"Blackbeard"</div>
+              <div class="char-full-card__tags"><span class="tag tag--yonko">Yonko</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">ผู้มีผลปีศาจ 2 ชนิดพร้อมกัน Yami Yami no Mi + Gura Gura no Mi อดีต Shichibukai</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">3,996,000,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="kaido" data-group="yonko">
+            <div class="char-full-card__avatar" style="background:#ede0ff">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/e/e9/Kaido_Anime_Infobox.png/revision/latest/scale-to-width-down/300?cb=20210625051831" alt="Kaido" onerror="this.outerHTML='🐉'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Kaido</div>
+              <div class="char-full-card__alias">"King of the Beasts"</div>
+              <div class="char-full-card__tags"><span class="tag tag--yonko">Former Yonko</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">ครองเกาะ Wano กินผล Uo Uo no Mi Model: Seiryu แปลงเป็นมังกร ถูก Luffy พ่ายใน Wano</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">4,611,100,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="charlotte linlin big mom" data-group="yonko">
+            <div class="char-full-card__avatar" style="background:#fce8f5">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/d/d8/Charlotte_Linlin_Anime_Infobox.png/revision/latest/scale-to-width-down/300?cb=20180423150804" alt="Big Mom" onerror="this.outerHTML='👑'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Charlotte Linlin</div>
+              <div class="char-full-card__alias">"Big Mom"</div>
+              <div class="char-full-card__tags"><span class="tag tag--yonko">Former Yonko</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">ราชินีแห่ง Totto Land กินผล Soru Soru no Mi ดูดวิญญาณได้ มีลูก 85 คน</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">4,388,000,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- MARINES -->
+        <h2 class="section-title mb-32">⚓ Marines</h2>
+        <div class="card-grid card-grid--4" style="margin-bottom:56px">
+
+          <div class="char-full-card" data-name="monkey d garp" data-group="marine">
+            <div class="char-full-card__avatar" style="background:#dde8ff">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/7/77/Monkey_D._Garp_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20220625190002" alt="Garp" onerror="this.outerHTML='⚓'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Monkey D. Garp</div>
+              <div class="char-full-card__alias">"Hero of the Marines"</div>
+              <div class="char-full-card__tags"><span class="tag tag--marine">Vice Admiral</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">ปู่ของ Luffy วีรบุรุษของ Marines ผู้เคยไล่จับ Gol D. Roger หลายครั้ง พลัง Haki ล้วนๆ</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ตำแหน่ง</span>
+                <span class="char-full-card__bounty-val">Vice Admiral</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="sengoku" data-group="marine">
+            <div class="char-full-card__avatar" style="background:#fef9e0">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/d/d8/Sengoku_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20220625190318" alt="Sengoku" onerror="this.outerHTML='🪖'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Sengoku</div>
+              <div class="char-full-card__alias">"Sengoku the Buddha"</div>
+              <div class="char-full-card__tags"><span class="tag tag--marine">Fleet Admiral (Former)</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">อดีต Fleet Admiral กินผล Hito Hito no Mi Model: Daibutsu แปลงเป็นพระพุทธรูปทอง</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ตำแหน่ง</span>
+                <span class="char-full-card__bounty-val">Fleet Admiral (Former)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="akainu sakazuki" data-group="marine">
+            <div class="char-full-card__avatar" style="background:#fce8e8">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/e/e9/Sakazuki_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20220625185455" alt="Akainu" onerror="this.outerHTML='🌋'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Sakazuki</div>
+              <div class="char-full-card__alias">"Akainu"</div>
+              <div class="char-full-card__tags"><span class="tag tag--marine">Fleet Admiral</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">Fleet Admiral ปัจจุบัน กินผล Magu Magu no Mi ควบคุมลาวา ผู้สังหาร Ace</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ตำแหน่ง</span>
+                <span class="char-full-card__bounty-val">Fleet Admiral</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="aokiji kuzan" data-group="marine">
+            <div class="char-full-card__avatar" style="background:#dceefa">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/b/b3/Kuzan_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20220625184741" alt="Aokiji" onerror="this.outerHTML='🧊'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Kuzan</div>
+              <div class="char-full-card__alias">"Aokiji"</div>
+              <div class="char-full-card__tags"><span class="tag tag--marine">Admiral (Former)</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">อดีต Admiral กินผล Hie Hie no Mi ควบคุมน้ำแข็ง ลาออกหลังแพ้ Akainu ใน Punk Hazard</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ตำแหน่ง</span>
+                <span class="char-full-card__bounty-val">Admiral (Former)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="kizaru borsalino" data-group="marine">
+            <div class="char-full-card__avatar" style="background:#fefce8">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/1/14/Borsalino_Anime_Infobox.png/revision/latest/scale-to-width-down/300?cb=20190603023753" alt="Kizaru" onerror="this.outerHTML='💛'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Borsalino</div>
+              <div class="char-full-card__alias">"Kizaru"</div>
+              <div class="char-full-card__tags"><span class="tag tag--marine">Admiral</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">Admiral กินผล Pika Pika no Mi ควบคุมแสง เดินทางด้วยความเร็วแสง สีหน้าเรื่อยๆ</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ตำแหน่ง</span>
+                <span class="char-full-card__bounty-val">Admiral</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="smoker" data-group="marine">
+            <div class="char-full-card__avatar" style="background:#f0fdf4">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/f/f0/Smoker_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20220625190134" alt="Smoker" onerror="this.outerHTML='💨'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Smoker</div>
+              <div class="char-full-card__alias">"White Hunter"</div>
+              <div class="char-full-card__tags"><span class="tag tag--marine">Vice Admiral</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">กินผล Moku Moku no Mi ควบคุมควัน ไล่ตาม Luffy ตั้งแต่ East Blue ยึดหลัก Absolute Justice</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ตำแหน่ง</span>
+                <span class="char-full-card__bounty-val">Vice Admiral</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- WARLORDS -->
+        <h2 class="section-title mb-32">⚔️ Shichibukai (Seven Warlords)</h2>
+        <div class="card-grid card-grid--4" style="margin-bottom:56px">
+
+          <div class="char-full-card" data-name="dracule mihawk" data-group="warlord">
+            <div class="char-full-card__avatar" style="background:#1e1e2e">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/2/2d/Dracule_Mihawk_Manga_Infobox.png/revision/latest/scale-to-width-down/300?cb=20230316230859" alt="Mihawk" onerror="this.outerHTML='🦅'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Dracule Mihawk</div>
+              <div class="char-full-card__alias">"Hawk-Eye Mihawk"</div>
+              <div class="char-full-card__tags"><span class="tag tag--warlord">Former Warlord</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">นักดาบอันดับ 1 ของโลก ใช้ดาบ Yoru เป็นอาจารย์ฝึก Zoro ใน Mihawk's Castle</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">3,590,000,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="boa hancock" data-group="warlord">
+            <div class="char-full-card__avatar" style="background:#fce8f5">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/f/f0/Boa_Hancock_Anime_Infobox.png/revision/latest/scale-to-width-down/300?cb=20230126022456" alt="Boa Hancock" onerror="this.outerHTML='🐍'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Boa Hancock</div>
+              <div class="char-full-card__alias">"Pirate Empress"</div>
+              <div class="char-full-card__tags"><span class="tag tag--warlord">Former Warlord</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">ราชินีแห่ง Amazon Lily กินผล Mero Mero no Mi แปลงคนเป็นหิน รัก Luffy อย่างแรงกล้า</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">1,659,000,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="donquixote doflamingo" data-group="warlord">
+            <div class="char-full-card__avatar" style="background:#fff0f8">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/7/7e/Donquixote_Doflamingo_Anime_Infobox.png/revision/latest/scale-to-width-down/300?cb=20221101232716" alt="Doflamingo" onerror="this.outerHTML='🕷'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Donquixote Doflamingo</div>
+              <div class="char-full-card__alias">"Heavenly Yaksha"</div>
+              <div class="char-full-card__tags"><span class="tag tag--warlord">Former Warlord</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">อดีตกษัตริย์ Dressrosa กินผล Ito Ito no Mi ควบคุมเส้นใย Donquixote Family</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">340,000,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="crocodile sir" data-group="warlord">
+            <div class="char-full-card__avatar" style="background:#fef9e0">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/a/a3/Crocodile_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20220625184258" alt="Crocodile" onerror="this.outerHTML='🐊'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Sir Crocodile</div>
+              <div class="char-full-card__alias">"Desert King"</div>
+              <div class="char-full-card__tags"><span class="tag tag--warlord">Former Warlord</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">กินผล Suna Suna no Mi ควบคุมทราย ผู้ร้ายหลักใน Alabasta Arc หัวหน้า Baroque Works</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">1,965,000,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="gecko moria" data-group="warlord">
+            <div class="char-full-card__avatar" style="background:#1a1a2a">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/0/0c/Gecko_Moria_Anime_Infobox.png/revision/latest/scale-to-width-down/300?cb=20180412151748" alt="Gecko Moria" onerror="this.outerHTML='👻'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Gecko Moria</div>
+              <div class="char-full-card__alias">"Gecko Moria"</div>
+              <div class="char-full-card__tags"><span class="tag tag--warlord">Former Warlord</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">กินผล Kage Kage no Mi ควบคุมเงา ครองเรือผีลอยฟ้า Thriller Bark</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">320,000,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="bartholomew kuma" data-group="warlord">
+            <div class="char-full-card__avatar" style="background:#dceefa">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/0/08/Bartholomew_Kuma_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20220625183900" alt="Kuma" onerror="this.outerHTML='🐻'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Bartholomew Kuma</div>
+              <div class="char-full-card__alias">"Tyrant Kuma"</div>
+              <div class="char-full-card__tags"><span class="tag tag--warlord">Former Warlord</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">กินผล Nikyu Nikyu no Mi อัดความเจ็บปวดและส่งคนบินได้ แปลงเป็น Pacifista</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">340,000,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- REVOLUTIONARY -->
+        <h2 class="section-title mb-32">✊ Revolutionary Army</h2>
+        <div class="card-grid card-grid--4" style="margin-bottom:56px">
+
+          <div class="char-full-card" data-name="monkey d dragon" data-group="revolutionary">
+            <div class="char-full-card__avatar" style="background:#ddf0e4">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/f/f5/Monkey_D._Dragon_Anime_Infobox.png/revision/latest/scale-to-width-down/300?cb=20240818043354" alt="Dragon" onerror="this.outerHTML='🌪'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Monkey D. Dragon</div>
+              <div class="char-full-card__alias">"The World's Most Wanted Man"</div>
+              <div class="char-full-card__tags"><span class="tag tag--revolutionary">Commander</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">พ่อของ Luffy หัวหน้ากองทัพปฏิวัติ ศัตรูของ World Government ควบคุมลม (คาดเดา)</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">ไม่เปิดเผย</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="sabo" data-group="revolutionary">
+            <div class="char-full-card__avatar" style="background:#fef9e0">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/c/c2/Sabo_Anime_Infobox.png/revision/latest/scale-to-width-down/300?cb=20161122012115" alt="Sabo" onerror="this.outerHTML='🎩'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Sabo</div>
+              <div class="char-full-card__alias">"Chief of Staff"</div>
+              <div class="char-full-card__tags"><span class="tag tag--revolutionary">Chief of Staff</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">พี่คนกลางของ Luffy กินผล Mera Mera no Mi ต่อจาก Ace เป็นมือขวาของ Dragon</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">602,000,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="emporio ivankov" data-group="revolutionary">
+            <div class="char-full-card__avatar" style="background:#f5e8ff">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/d/de/Emporio_Ivankov_Anime_Infobox.png/revision/latest/scale-to-width-down/300?cb=20180624120810" alt="Ivankov" onerror="this.outerHTML='💉'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Emporio Ivankov</div>
+              <div class="char-full-card__alias">"Miracle Person"</div>
+              <div class="char-full-card__tags"><span class="tag tag--revolutionary">Commander</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">กินผล Horu Horu no Mi ฉีดฮอร์โมนเปลี่ยนเพศและรักษาได้ ราชาแห่ง Kamabakka Kingdom</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">ไม่ทราบ</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- OTHER KEY CHARACTERS -->
+        <h2 class="section-title mb-32">🌟 ตัวละครสำคัญอื่นๆ</h2>
+        <div class="card-grid card-grid--4">
+
+          <div class="char-full-card" data-name="gol d roger" data-group="other">
+            <div class="char-full-card__avatar" style="background:#fef9e0">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/3/3c/Gol_D_Roger_Anime_Concept_Art.png/revision/latest/scale-to-width-down/300?cb=20200104162145" alt="Gol D. Roger" onerror="this.outerHTML='👒'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Gol D. Roger</div>
+              <div class="char-full-card__alias">"King of the Pirates"</div>
+              <div class="char-full-card__tags"><span class="tag tag--other">Pirate King</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">ราชาโจรสลัดคนแรก ผู้พบ One Piece และ Laugh Tale ประหารชีวิตอย่างสมัครใจ</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">5,564,800,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="portgas d ace" data-group="other">
+            <div class="char-full-card__avatar" style="background:#fff3e0">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/4/4f/Portgas_D._Ace_Anime_Infobox.png/revision/latest/scale-to-width-down/300?cb=20220311194021" alt="Portgas D. Ace" onerror="this.outerHTML='🔥'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Portgas D. Ace</div>
+              <div class="char-full-card__alias">"Fire Fist Ace"</div>
+              <div class="char-full-card__tags"><span class="tag tag--other">Whitebeard Pirates</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">พี่คนโตของ Luffy บุตร Gol D. Roger กินผล Mera Mera no Mi เสียชีวิตใน Marineford</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">550,000,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="whitebeard edward newgate" data-group="other">
+            <div class="char-full-card__avatar" style="background:#dceefa">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/9/9e/Edward_Newgate_Anime_Infobox.png/revision/latest/scale-to-width-down/300?cb=20180402145454" alt="Whitebeard" onerror="this.outerHTML='🌊'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Edward Newgate</div>
+              <div class="char-full-card__alias">"Whitebeard"</div>
+              <div class="char-full-card__tags"><span class="tag tag--yonko">Former Yonko</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">ผู้แข็งแกร่งที่สุดในโลกยุคหนึ่ง กินผล Gura Gura no Mi สั่นสะเทือนทุกสิ่ง เสียชีวิตใน Marineford</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">5,046,000,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="trafalgar law" data-group="other">
+            <div class="char-full-card__avatar" style="background:#eeebff">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/e/e6/Trafalgar_D._Water_Law_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20220625190756" alt="Trafalgar Law" onerror="this.outerHTML='⚕️'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Trafalgar D. Water Law</div>
+              <div class="char-full-card__alias">"Surgeon of Death"</div>
+              <div class="char-full-card__tags"><span class="tag tag--warlord">Former Warlord</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">กินผล Ope Ope no Mi สร้าง "Room" ตัดและสลับสิ่งของ พันธมิตร Luffy ใน Dressrosa–Wano</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">3,000,000,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="eustass kid" data-group="other">
+            <div class="char-full-card__avatar" style="background:#fce8e8">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/b/b2/Eustass_Kid_Anime_Post_Timeskip_Infobox.png/revision/latest/scale-to-width-down/300?cb=20220625184409" alt="Eustass Kid" onerror="this.outerHTML='🔩'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Eustass Kid</div>
+              <div class="char-full-card__alias">"Captain Kid"</div>
+              <div class="char-full-card__tags"><span class="tag tag--other">Worst Generation</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">กินผล Jiki Jiki no Mi ควบคุมแม่เหล็ก หนึ่งใน Worst Generation ต่อสู้ Big Mom ร่วมกับ Law</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">3,000,000,000 Berry</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="yamato" data-group="other">
+            <div class="char-full-card__avatar" style="background:#dde8ff">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/b/bd/Yamato_Anime_Infobox.png/revision/latest/scale-to-width-down/300?cb=20220119060149" alt="Yamato" onerror="this.outerHTML='⚡'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Yamato</div>
+              <div class="char-full-card__alias">"Kaido's Son"</div>
+              <div class="char-full-card__tags"><span class="tag tag--other">Wano</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">บุตรของ Kaido กินผล Inu Inu no Mi Model: Okuchi no Makami บูชา Oden ร่วมปกป้อง Wano</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ค่าหัว</span>
+                <span class="char-full-card__bounty-val">ไม่ทราบ</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="kozuki oden" data-group="other">
+            <div class="char-full-card__avatar" style="background:#fef9e0">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/e/e4/Kozuki_Oden_Anime_Infobox.png/revision/latest/scale-to-width-down/300?cb=20201010200736" alt="Kozuki Oden" onerror="this.outerHTML='🌊'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Kozuki Oden</div>
+              <div class="char-full-card__alias">"Mountain God Slayer"</div>
+              <div class="char-full-card__tags"><span class="tag tag--other">Wano Daimyo</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">ไดเมียวแห่ง Kuri ผู้เดินทางกับ Roger และ Whitebeard ผู้ถอดรหัส Poneglyph ถูก Kaido ประหาร</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ตำแหน่ง</span>
+                <span class="char-full-card__bounty-val">Daimyo of Kuri</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="char-full-card" data-name="imu sama" data-group="other">
+            <div class="char-full-card__avatar" style="background:#111122">
+              <img src="https://static.wikia.nocookie.net/onepiece/images/4/44/Imu_Anime_Infobox.png/revision/latest/scale-to-width-down/300?cb=20220710162055" alt="Imu" onerror="this.outerHTML='👁'" />
+            </div>
+            <div class="char-full-card__body">
+              <div class="char-full-card__name">Imu-sama</div>
+              <div class="char-full-card__alias">"Ruler of the Empty Throne"</div>
+              <div class="char-full-card__tags"><span class="tag tag--other">World Government</span></div>
+              <p style="font-size:.8rem;color:var(--color-muted);line-height:1.7">ผู้ปกครองลับสูงสุดของ World Government นั่งบน Empty Throne ที่ห้ามมีใครนั่ง</p>
+              <div class="char-full-card__bounty-row">
+                <span class="char-full-card__bounty-label">ตำแหน่ง</span>
+                <span class="char-full-card__bounty-val">Ruler (Secret)</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo"><span class="logo-icon">☠</span><span>One Piece Encyclopedia</span></div>
+        <p class="footer-credit">ข้อมูลอ้างอิงจากมังงะและอนิเมะ One Piece โดย Eiichiro Oda · Shueisha</p>
+        <p class="footer-note">Fan-made encyclopedia — ไม่ใช่เว็บทางการ</p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
